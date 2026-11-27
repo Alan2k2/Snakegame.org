@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111811">
+  <title>Snake Arcade</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="game.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="brand"><span class="brand-icon" aria-hidden="true">▦</span> SNAKE<span class="brand-accent">ARCADE</span></div>
+    <a href="https://github.com/Alan2k2/Snakegame.org" class="source">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <h1>Snake<span>.</span></h1>
+    <div class="layout">
+      <section class="cabinet" aria-label="Game">
+        <div class="board">
+          <canvas id="board" width="480" height="480" aria-label="Snake game board"></canvas>
+          <div id="overlay" class="overlay">
+            <div class="overlay-card">
+              <p id="message" role="status">Ready to play?</p>
+              <button id="play" class="primary">Play game <span aria-hidden="true">▶</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="cabinet-footer"><span><i aria-hidden="true"></i> <span id="status">Ready</span></span><span>20 × 20</span></div>
+      </section>
+      <aside class="sidebar" aria-label="Game settings and controls">
+        <div class="scores">
+          <div class="panel score"><span>Score</span><strong id="score">00</strong></div>
+          <div class="panel score"><span>Best</span><strong id="best">00</strong></div>
+        </div>
+        <section class="panel settings">
+          <h2>Difficulty</h2>
+          <div role="group" aria-label="Difficulty" class="difficulty">
+            <button data-level="easy" aria-pressed="false">Easy</button>
+            <button data-level="normal" aria-pressed="true">Normal</button>
+            <button data-level="hard" aria-pressed="false">Hard</button>
+          </div>
+          <div class="actions">
+            <button id="pause" disabled>Pause</button>
+            <button id="restart">Restart</button>
+          </div>
+        </section>
+        <section class="panel controls">
+          <h2>Controls</h2>
+          <div class="arrows" role="group" aria-label="Steer">
+            <button data-direction="up" aria-label="Up">↑</button>
+            <button data-direction="left" aria-label="Left">←</button>
+            <button data-direction="down" aria-label="Down">↓</button>
+            <button data-direction="right" aria-label="Right">→</button>
+          </div>
+          <p><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or arrow keys to steer</p>
+          <p><kbd>Space</kbd> to start or pause</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

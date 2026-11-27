@@ -1,5 +1,17 @@
-
 # Snakegame.org
+
+Snake Arcade is a browser version of the Java Swing project. It supports keyboard and touch controls, adjustable speed, pause and restart, and a best score saved in the browser.
+
+## Run locally
+
+From the checkout, run `python3 -m http.server 3000 --directory web` and open `http://localhost:3000`. Use the arrow keys, W/A/S/D, or the on-screen controls to steer. The game starts on Space or when you select **Play game**.
+
+## Deploy to Render
+
+In the Render dashboard, create a **Blueprint** and connect this GitHub repository on the `main` branch. Render reads `render.yaml` and publishes the `web` directory as a static site. The browser game needs no backend or environment variables.
+
+## Original Java Swing game
+
 <body>
 <h4>
   <font family="Times New Roman" color="green">
