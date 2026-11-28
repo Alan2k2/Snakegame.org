@@ -18,7 +18,7 @@
     <div class="layout">
       <section class="cabinet" aria-label="Game">
         <div class="board">
-          <canvas id="board" width="480" height="480" aria-label="Snake game board"></canvas>
+          <canvas id="board" tabindex="-1" width="480" height="480" aria-label="Snake game board"></canvas>
           <div id="overlay" class="overlay">
             <div class="overlay-card">
               <p id="message" role="status">Ready to play?</p>
@@ -32,10 +32,20 @@
         <div class="scores">
           <div class="panel score"><span>Score</span><strong id="score">00</strong></div>
           <div class="panel score"><span>Best</span><strong id="best">00</strong></div>
+          <div class="panel score"><span>Fruit</span><strong id="fruit-count">00</strong></div>
         </div>
         <section class="panel settings">
+          <h2>Mode</h2>
+          <div role="group" aria-label="Mode" class="options mode-options">
+            <button data-mode="classic" aria-pressed="true">Classic</button>
+            <button data-mode="wrap" aria-pressed="false">Wrap</button>
+            <button data-mode="obstacles" aria-pressed="false">Obstacles</button>
+            <button data-mode="daily" aria-pressed="false">Daily Challenge</button>
+          </div>
+          <p id="mode-rules" class="mode-rules">Hitting a wall ends the run.</p>
+          <p class="mode-rules">Switching modes resets the run.</p>
           <h2>Difficulty</h2>
-          <div role="group" aria-label="Difficulty" class="difficulty">
+          <div role="group" aria-label="Difficulty" class="options">
             <button data-level="easy" aria-pressed="false">Easy</button>
             <button data-level="normal" aria-pressed="true">Normal</button>
             <button data-level="hard" aria-pressed="false">Hard</button>
@@ -43,6 +53,7 @@
           <div class="actions">
             <button id="pause" disabled>Pause</button>
             <button id="restart">Restart</button>
+            <button id="sound" aria-pressed="false">Sound</button>
           </div>
         </section>
         <section class="panel controls">
@@ -54,7 +65,8 @@
             <button data-direction="right" aria-label="Right">→</button>
           </div>
           <p><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or arrow keys to steer</p>
-          <p><kbd>Space</kbd> to start or pause</p>
+          <p class="swipe-help">Swipe the board to steer</p>
+          <p><kbd>Space</kbd> to start or pause · <kbd>R</kbd> to restart</p>
         </section>
       </aside>
     </div>

@@ -4,7 +4,9 @@ Snake Arcade is a browser version of the Java Swing project. It supports keyboar
 
 ## Run locally
 
-From the checkout, run `python3 -m http.server 3000 --directory web` and open `http://localhost:3000`. Use the arrow keys, W/A/S/D, or the on-screen controls to steer. The game starts on Space or when you select **Play game**.
+From the checkout, run `python3 -m http.server 3000 --directory web` and open `http://localhost:3000`. Use the arrow keys, W/A/S/D, or the on-screen controls to steer. On a touch screen, you can also swipe the board. The game starts on Space or when you select **Play game**. Press R to restart.
+
+In **Classic**, hitting a wall ends the run. In **Wrap**, the snake crosses to the opposite edge, and every fifth fruit is a gold diamond worth three points. In **Obstacles**, navigate a fixed maze of blocks. In **Daily Challenge**, players at the same point in a run with the same moves get the same food placements. The challenge uses Normal speed and resets at midnight UTC. Hitting the snake’s body ends any mode. Best scores are stored in your browser, with a separate record for each mode and each Daily Challenge. The Fruit counter tracks how many pieces you ate, independent of bonus points. New runs begin with a three-second countdown. The **Sound** button enables optional arcade tones and remembers your preference.
 
 ## Deploy to Render
 
